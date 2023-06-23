@@ -1,1 +1,1 @@
-Template
+[EtherealCore](https://github.com/EtherealDevTeam/EtherealMC/wiki/EtherealCore)
