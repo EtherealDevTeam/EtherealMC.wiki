@@ -1,24 +1,24 @@
-- [x] /setspawn [world]
+- [x] /setspawn [world]  
 Alias:  
 Description:  
 Usage:  
-- [x] /spawn [world]
+- [x] /spawn [world]  
 Alias:  
 Description:  
 Usage:  
-- [ ] /sethome [homename]
+- [ ] /sethome [homename]  
 Alias:  
 Description:  
 Usage:  
-- [ ] /home [homename]
+- [ ] /home [homename]  
 Alias:  
 Description:  
 Usage:  
-- [ ] /delhome [homename]
+- [ ] /delhome [homename]  
 Alias:  
 Description:  
 Usage:  
-- [ ] /renamehome [homename] [newhomename]
+- [ ] /renamehome [homename] [newhomename]  
 Alias:  
 Description:  
 Usage:  
