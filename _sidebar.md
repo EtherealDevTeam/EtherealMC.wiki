@@ -1,2 +1,3 @@
 [EtherealMC](https://github.com/EtherealDevTeam/EtherealMC/wiki)
 > [EtherealCore](https://github.com/EtherealDevTeam/EtherealMC/wiki/EtherealCore)
+> > [Commands](https://github.com/EtherealDevTeam/EtherealMC/wiki/EC---Commands)
