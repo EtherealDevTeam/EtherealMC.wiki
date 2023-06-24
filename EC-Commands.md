@@ -6,11 +6,11 @@ Usage:
 Alias:  
 Description:  
 Usage:  
-- [ ] /sethome [homename]  
+- [x] /sethome [homename]  
 Alias:  
 Description:  
 Usage:  
-- [ ] /home [homename]  
+- [x] /home [homename]  
 Alias:  
 Description:  
 Usage:  
